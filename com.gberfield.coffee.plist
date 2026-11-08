@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Template: install.sh replaces @APP@ with the installed Coffee.app path. -->
+<plist version="1.0"><dict>
+  <key>Label</key><string>com.gberfield.coffee</string>
+  <key>ProgramArguments</key><array>
+    <string>@APP@/Contents/MacOS/Coffee</string>
+  </array>
+  <key>RunAtLoad</key><true/>
+  <!-- Restart after a crash; Quit (a clean exit) stays quit until next login. -->
+  <key>KeepAlive</key><dict>
+    <key>SuccessfulExit</key><false/>
+  </dict>
+  <key>LimitLoadToSessionType</key><string>Aqua</string>
+  <key>ProcessType</key><string>Interactive</string>
+</dict></plist>
